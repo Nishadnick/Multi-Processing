@@ -1,0 +1,3 @@
+3 fd_out=3
+ fd2=1
+new fd2=1 and fd3=1
